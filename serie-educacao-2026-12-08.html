@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dot plot: o gráfico de pontinhos que mostra para onde vão os juros nos Estados Unidos — e por que o mercado vai ler cada ponto na quarta-feira · Série Educação — 8 de dezembro de 2026 · Jornal PVSR INVEST by PSVR HOLDING TECH</title>
+<meta name="description" content="Série Educação do Jornal PVSR INVEST: o que é o dot plot do Fed, como cada um dos 18 dirigentes marca para onde acha que vão os juros, o que a mediana de 4,1% de setembro significa — e por que a atualização de quarta-feira, 9 de dezembro, na Superquarta, vai mexer com o dólar, a Selic e a bolsa. Conteúdo informativo e educacional.">
+<style>
+:root{
+  --bg:#060608; --line:#232329; --hairline:#1c1c22;
+  --silver:#c0c0c8; --silver-dim:#8a8a94;
+  --gold:#c9a227; --gold-bright:#e8c85a; --gold-faint:rgba(201,162,39,.45);
+  --text:#f2f2f4; --text-dim:#b9b9c0;
+  --green:#4ade80; --red:#f87171;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Georgia,'Times New Roman',serif;line-height:1.6;overflow-x:hidden}
+a{color:var(--gold-bright)}
+header,section,main,footer{position:relative;z-index:1}
+.masthead{border-bottom:1px solid var(--gold-faint);padding:0 0 22px}
+.masthead-top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;max-width:1100px;margin:0 auto;padding:16px 20px 0;font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--silver-dim)}
+.masthead-ed{color:var(--gold-bright)}
+.masthead-title{text-align:center;padding:26px 20px 4px}
+.monogram{font-weight:700;font-size:clamp(34px,7vw,52px);letter-spacing:.04em;line-height:1}
+.mono-pvsr{color:#e8e8ec}.mono-invest{color:var(--gold)}
+.masthead-sub{margin-top:12px;font-family:Arial,Helvetica,sans-serif;font-size:15px;letter-spacing:.22em;text-transform:uppercase;color:var(--silver)}
+.masthead-sub .gold{color:var(--gold-bright)}
+.masthead-tag{margin-top:10px;font-style:italic;color:var(--text-dim);font-size:16px}
+main{max-width:1100px;margin:0 auto;padding:0 20px 40px}
+h1{font-size:clamp(26px,4.5vw,42px);line-height:1.15;margin:10px 0 14px}
+h2{font-size:26px;line-height:1.2;margin:34px 0 10px;color:var(--gold-bright)}
+h3{font-size:20px;line-height:1.3;margin:26px 0 8px}
+p{font-size:17px;color:var(--text-dim);margin:0 0 14px}
+p strong,li strong{color:var(--text)}
+ul,ol{color:var(--text-dim);font-size:17px;margin:0 0 14px;padding-left:22px}
+li{margin-bottom:8px}
+table{width:100%;border-collapse:collapse;margin:10px 0 16px 0;font-family:Arial,Helvetica,sans-serif;font-size:15px}
+th{background:#1a1a24;color:var(--gold-bright);text-align:left;padding:9px 10px;border-bottom:1px solid var(--gold-faint);font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+td{padding:8px 10px;border-bottom:1px solid var(--hairline);color:var(--text-dim)}
+td strong{color:var(--text)}
+.num{text-align:right;font-variant-numeric:tabular-nums}
+.kicker{font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-bright)}
+.voltar{max-width:1100px;margin:0 auto;padding:16px 20px 0;font-family:Arial,Helvetica,sans-serif;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+.voltar a{color:var(--gold-bright);text-decoration:none}
+.voltar a:hover{text-decoration:underline}
+.lead{font-size:19px;color:var(--text-dim);max-width:860px}
+.meta{margin-top:14px;font-family:Arial,Helvetica,sans-serif;font-size:13px;color:var(--silver-dim)}
+.quadro{margin:26px 0;padding:6px 0 6px 24px;border-left:3px solid var(--gold)}
+.quadro-badge{display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#111;background:var(--gold);padding:5px 12px;font-weight:700;margin-bottom:12px}
+.quadro h3{margin-top:0}
+.quadro p{font-size:17px;max-width:860px}
+.fonte{font-family:Arial,Helvetica,sans-serif;font-size:13px;color:var(--silver-dim);margin-top:6px}
+.fontes{margin-top:34px;padding-top:18px;border-top:1px solid var(--hairline);font-family:Arial,Helvetica,sans-serif;font-size:13px;color:var(--silver-dim);line-height:1.7}
+.aviso{font-family:Arial,Helvetica,sans-serif;font-size:14px;color:var(--silver-dim);margin-top:26px;padding:16px 18px;border:1px solid var(--gold-faint);background:rgba(201,162,39,.06)}
+footer{border-top:1px solid var(--gold-faint);padding:30px 20px 38px;text-align:center}
+.footer-mono{font-weight:700;font-size:30px;letter-spacing:.04em}
+.footer-by{font-family:Arial,Helvetica,sans-serif;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--silver-dim)}
+.footer-credit{margin-top:10px;font-family:Arial,Helvetica,sans-serif;font-size:14px;color:var(--silver)}
+.footer-note{margin-top:6px;font-family:Arial,Helvetica,sans-serif;font-size:12px;color:var(--silver-dim)}
+hr.sep{border:0;border-top:1px solid var(--gold-faint);margin:56px 0}
+@media (max-width:600px){
+  main{padding:0 14px 40px}
+  .quadro{padding-left:18px}
+  table{font-size:13px}
+}
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="masthead-top">
+    <span>Terça-feira, 8 de dezembro de 2026</span>
+    <span class="masthead-ed">Série Educação</span>
+    <span>PVSR INVEST by PSVR HOLDING TECH</span>
+  </div>
+  <div class="masthead-title">
+    <div class="monogram"><span class="mono-pvsr">PVSR</span> <span class="mono-invest">INVEST</span></div>
+    <div class="masthead-sub">Jornal <span class="gold">PVSR INVEST</span> by PSVR HOLDING TECH</div>
+    <div class="masthead-tag">Série Educação — o mercado explicado em linguagem simples, todos os dias.</div>
+  </div>
+</header>
+
+<div class="voltar"><a href="index.html">← Voltar ao jornal</a></div>
+
+<main>
+
+<article>
+  <div class="kicker">Série Educação · 8 de dezembro de 2026</div>
+  <h1>Dot plot: o gráfico de pontinhos que mostra para onde vão os juros nos Estados Unidos — e por que o mercado vai ler cada ponto na quarta-feira</h1>
+  <p class="lead">Hoje começa a reunião do banco central dos Estados Unidos, o Fed — e amanhã, <strong>quarta-feira, 9 de dezembro, às 14h de Washington</strong>, sai a decisão sobre os juros. O mercado dá como quase certa uma alta de <strong>0,25 ponto percentual, para 4,00%–4,25%</strong>, com cerca de <strong>95,6% de chance</strong>. Mas a decisão é só metade do evento: junto com ela, o Fed publica a atualização do <strong>dot plot</strong> — o gráfico em que cada dirigente marca, com um pontinho, para onde acha que os juros devem ir. Este artigo explica o que é esse gráfico, como se lê cada coluna de pontos, o que a última versão, de setembro, disse — e por que a de amanhã pode mexer com o dólar, a Selic e a bolsa no Brasil, no mesmo dia em que o Copom também decide os juros.</p>
+  <div class="meta">8 de dezembro de 2026 · Leitura de cerca de 14 minutos · Por Pedro Reis · PVSR INVEST by PSVR HOLDING TECH</div>
+
+  <h2>1. O que o mercado vai ver na quarta-feira, além da decisão</h2>
+  <p>Na quarta-feira, o Fed faz três coisas ao mesmo tempo. Primeiro, anuncia a decisão sobre a taxa básica de juros dos Estados Unidos, a <strong>federal funds rate</strong> — hoje na faixa de <strong>3,75%–4,00%</strong>. Segundo, publica o <strong>Resumo das Projeções Econômicas</strong>, em inglês <em>Summary of Economic Projections</em>, o documento com as previsões dos dirigentes para o crescimento, o desemprego, a inflação e os juros. Terceiro, o presidente do Fed, Warsh, dá uma coletiva de imprensa para explicar a decisão e responder perguntas. O dot plot é a parte mais famosa desse segundo documento — e é a que costuma mover o mercado tanto quanto a decisão em si.</p>
+  <p>O pano de fundo desta reunião é agitado. Na segunda-feira, o <strong>S&amp;P 500 caiu 1,02%</strong>, aos 7.222,54 pontos, o <strong>Nasdaq caiu 1,49%</strong>, aos 23.826,04, e o <strong>Dow Jones caiu 0,67%</strong>, aos 50.420,61 — e o índice de medo <strong>VIX subiu 7,34%</strong>, para 23,26. O rendimento do Tesouro americano de 10 anos está em <strong>5,01%</strong>. No Brasil, o <strong>Ibovespa caiu pela quinta vez seguida</strong>, aos 168.866,78 pontos (−0,83% no dia, −4,36% em cinco pregões), e o dólar fechou a <strong>R$ 5,6914</strong>. No domingo, o presidente dos Estados Unidos, Trump, pediu um corte “gigante” nos juros e disse que o país vive deflação — o Fed não comentou. É nesse clima que o mercado vai ler, ponto por ponto, o que os dirigentes do Fed acham que vai acontecer com os juros.</p>
+  <p>Há ainda um detalhe que torna esta quarta-feira especial para o Brasil: é a <strong>Superquarta</strong>. No mesmo dia, o Banco Central do Brasil decide a <strong>Selic</strong> — hoje em <strong>13,75% ao ano</strong>, e o mercado espera que o Copom a mantenha nesse nível. Duas decisões de juros, nos dois maiores bancos centrais do continente, no mesmo dia. O dot plot é uma das peças que o mercado vai usar para entender a primeira delas — e a primeira vai ser lida junto com a segunda.</p>
+
+  <h2>2. O que é o dot plot — um ponto por dirigente</h2>
+  <p>O dot plot é um gráfico de pontos — <em>dot</em>, em inglês, é ponto. Ele foi criado em <strong>2012</strong>, quando o Fed passou a publicar, quatro vezes por ano, as projeções de cada participante da reunião de política monetária. A ideia era simples: em vez de o mercado adivinhar o que cada dirigente pensa sobre os juros, cada um deles escreve a própria opinião — e o gráfico mostra todas elas, lado a lado.</p>
+  <p>Quem marca os pontos são os participantes do <strong>FOMC</strong>, o comitê que decide os juros nos Estados Unidos: os sete diretores do Fed e os doze presidentes dos bancos regionais do sistema — dezenove pessoas, quando todos os cargos estão preenchidos. Cada um deles envia, antes da reunião, a sua projeção para a taxa de juros no fim de cada ano e no longo prazo. Cada projeção vira um ponto no gráfico. Por isso o gráfico tem esse nome: ele é, literalmente, uma nuvem de pontinhos.</p>
+  <p>Em setembro, o gráfico teve <strong>18 pontos em vez de 19</strong>, porque o presidente do Fed, Warsh, não enviou as suas projeções — ele tem se recusado a participar dessa parte do exercício. É um detalhe que importa: quando um participante não envia a projeção, a mediana é calculada com um ponto a menos, e o mercado anota a ausência. Os pontos são <strong>anônimos</strong>: o gráfico mostra onde cada um acha que os juros devem estar, mas não diz quem é quem. Não dá para seguir um dirigente de um gráfico para o outro — e não dá para ligar a projeção de juros de uma pessoa à projeção dela para o crescimento ou para a inflação, porque as tabelas são publicadas separadamente.</p>
+  <p>Por fim, um ponto essencial: cada dirigente marca a taxa que ele considera <strong>adequada</strong>, segundo a sua própria leitura da economia — não a taxa que ele acha que o comitê vai decidir. O gráfico não é uma votação, não é um plano e não é uma promessa. É um retrato das opiniões individuais, naquele dia, com aquelas informações. Essa distinção é o que separa quem lê o dot plot do jeito certo de quem lê do jeito errado — e a seção 8 mostra o preço de confundir as duas coisas.</p>
+
+  <h2>3. Como ler o gráfico: as colunas, os pontos e a mediana</h2>
+  <p>O gráfico é organizado em colunas, uma para cada ano: o fim do ano corrente, os três anos seguintes e uma coluna chamada <strong>longo prazo</strong> — a taxa que os dirigentes consideram normal quando a economia está em equilíbrio, sem crise e sem pressa. Em cada coluna, os pontos são empilhados na vertical, de acordo com o nível de juros que cada dirigente projetou. Quando muitos pontos se juntam na mesma altura, forma-se um aglomerado: é o consenso. Quando os pontos se espalham, a dispersão é o recado: os dirigentes discordam entre si.</p>
+  <p>O número que o mercado cita primeiro é a <strong>mediana</strong> — o ponto do meio, quando se colocam todas as projeções em ordem. Com 18 participantes, a mediana fica entre o nono e o décimo ponto. A mediana não é a média: ela não é puxada por um ponto muito alto ou muito baixo, e é por isso que ela é a medida preferida. Quando o jornal diz “a mediana do dot plot é 4,1%”, ele está dizendo que metade dos dirigentes projeta juros abaixo disso e metade projeta acima.</p>
+  <p>Os pontos não são marcados em qualquer número: eles seguem a convenção das faixas de juros do Fed, que andam de 0,25 em 0,25 ponto percentual. Cada ponto representa o <strong>ponto médio de uma faixa</strong>. Por exemplo, um dirigente que acha adequada a faixa de 4,00%–4,25% marca o ponto em <strong>4,125%</strong> — que o Fed arredonda para <strong>4,1%</strong> nas tabelas. Um dirigente que defende a manutenção da faixa atual, de 3,75%–4,00%, marca <strong>3,875%</strong> — arredondado para 3,9%. É por isso que as medianas sempre aparecem com uma casa decimal e um número “estranho”, como 4,1% ou 3,9%: por trás dele há sempre uma faixa de 0,25 ponto.</p>
+
+  <h2>4. O que o dot plot de setembro disse — e o que mudou desde junho</h2>
+  <p>A última atualização do dot plot saiu em <strong>16 de setembro de 2026</strong>, junto com a primeira alta de juros desde 2023: o Fed subiu a taxa em 0,25 ponto percentual, para <strong>3,75%–4,00%</strong>, por unanimidade. O gráfico de setembro mudou bastante em relação ao de junho — e foi essa mudança que o mercado leu como um sinal de que o ciclo de altas não tinha terminado.</p>
+  <table>
+    <tr><th>Mediana do dot plot</th><th class="num">Junho de 2026</th><th class="num">Setembro de 2026</th><th class="num">O que mudou</th></tr>
+    <tr><td><strong>Fim de 2026</strong></td><td class="num">3,8%</td><td class="num"><strong>4,1%</strong></td><td class="num">Mais uma alta em 2026</td></tr>
+    <tr><td><strong>Fim de 2027</strong></td><td class="num">3,6%</td><td class="num"><strong>4,1%</strong></td><td class="num">Nenhum corte em 2027</td></tr>
+    <tr><td><strong>Fim de 2028</strong></td><td class="num">3,4%</td><td class="num"><strong>3,9%</strong></td><td class="num">Cortes só a partir de 2028</td></tr>
+    <tr><td><strong>Fim de 2029</strong></td><td class="num">—</td><td class="num"><strong>3,6%</strong></td><td class="num">Primeira projeção para 2029</td></tr>
+    <tr><td><strong>Longo prazo</strong></td><td class="num">3,1%</td><td class="num"><strong>3,2%</strong></td><td class="num">O “normal” subiu um pouco</td></tr>
+  </table>
+  <p>Traduzindo a tabela para linguagem simples: em junho, a mediana dizia que os juros terminariam 2026 em 3,8% e cairiam para 3,6% em 2027. Em setembro, a mediana passou a dizer que os juros terminam 2026 em <strong>4,1%</strong> — o ponto médio da faixa de <strong>4,00%–4,25%</strong> — e ficam parados em 4,1% durante todo o ano de 2027. Ou seja: mais uma alta de 0,25 ponto ainda em 2026, e nenhum corte no ano seguinte. Os cortes, pela mediana, só começariam em 2028, com a taxa caindo para 3,9%, e chegariam a 3,6% no fim de 2029.</p>
+  <p>A distribuição dos pontos conta a mesma história, com mais detalhe. Para o fim de 2026, <strong>12 dos 18 participantes</strong> projetaram uma alta — o ponto em 4,125% —, <strong>4 projetaram duas altas</strong> — o ponto em 4,375% — e só <strong>2 projetaram a manutenção</strong> da faixa atual. Em junho, só 6 participantes viam ao menos duas altas em 2026. O recado de setembro foi claro: a maioria do comitê achava que os juros ainda precisavam subir — e achava que precisariam ficar altos por mais tempo. Na reunião seguinte, em outubro, o Fed manteve a faixa em 3,75%–4,00% — e deixou para dezembro a alta que a mediana de setembro já anunciava.</p>
+
+  <h2>5. O SEP: o dot plot não vem sozinho</h2>
+  <p>O dot plot é a parte mais citada do Resumo das Projeções Econômicas — mas ele é só uma parte. O mesmo documento traz as projeções medianas dos dirigentes para o crescimento, o desemprego e a inflação. E é a combinação das quatro projeções que conta a história completa: o que os dirigentes acham da economia explica por que eles marcam aqueles juros.</p>
+  <table>
+    <tr><th>Mediana do SEP — setembro de 2026</th><th class="num">2026</th><th class="num">2027</th><th class="num">2028</th><th class="num">2029</th></tr>
+    <tr><td><strong>Crescimento do PIB</strong></td><td class="num">2,3%</td><td class="num">2,4%</td><td class="num">2,2%</td><td class="num">2,1%</td></tr>
+    <tr><td><strong>Taxa de desemprego</strong></td><td class="num">4,1%</td><td class="num">4,1%</td><td class="num">4,1%</td><td class="num">4,1%</td></tr>
+    <tr><td><strong>Inflação (PCE)</strong></td><td class="num">3,7%</td><td class="num">2,3%</td><td class="num">2,1%</td><td class="num">2,0%</td></tr>
+    <tr><td><strong>Inflação núcleo (PCE núcleo)</strong></td><td class="num">3,4%</td><td class="num">2,5%</td><td class="num">2,2%</td><td class="num">2,0%</td></tr>
+    <tr><td><strong>Taxa de juros (federal funds)</strong></td><td class="num"><strong>4,1%</strong></td><td class="num"><strong>4,1%</strong></td><td class="num"><strong>3,9%</strong></td><td class="num"><strong>3,6%</strong></td></tr>
+  </table>
+  <p>Lendo a tabela em conjunto: os dirigentes projetavam, em setembro, uma economia crescendo <strong>2,3% em 2026 e 2,4% em 2027</strong>, com o desemprego parado em <strong>4,1%</strong> — e uma inflação de <strong>3,7% em 2026</strong>, ainda bem acima da meta de 2%, caindo devagar até chegar aos 2,0% só em 2029. É essa combinação — crescimento sólido, emprego firme e inflação alta por mais tempo — que justifica os pontos de setembro: se a inflação demora a voltar para a meta, os juros precisam ficar altos por mais tempo para contê-la.</p>
+  <p>Compare com o Brasil, para sentir a diferença de escala: o Boletim Focus desta segunda-feira projeta o IPCA brasileiro em <strong>5,32% para 2027</strong> — a oitava alta seguida da projeção —, o PIB de 2027 em só <strong>0,71%</strong> — a oitava queda seguida — e a Selic em <strong>13,75%</strong> no fim de 2026 e <strong>13,00%</strong> no fim de 2027. Nos Estados Unidos, o problema é uma inflação de 3,7% que demora a cair; no Brasil, é uma inflação projetada acima do teto da meta, de 4,5%, com o crescimento quase parado. Os dois bancos centrais enfrentam o mesmo dilema — inflação alta e crescimento fraco — mas em doses diferentes. E é por isso que, na quarta-feira, o mercado vai ler os dois documentos lado a lado: o dot plot americano e o comunicado do Copom.</p>
+
+  <h2>6. Por que pontinhos mexem com o dólar, a bolsa e a Selic</h2>
+  <p>À primeira vista, parece estranho: como é que um gráfico com 18 pontinhos pode derrubar a bolsa ou empurrar o dólar para cima? A resposta está no que a taxa de juros dos Estados Unidos representa. Ela é o preço do dinheiro mais seguro do mundo — o rendimento que o investidor recebe para deixar o dinheiro parado em títulos do Tesouro americano. Quando o Fed sinaliza que os juros vão ficar altos por mais tempo, o rendimento desses títulos sobe — e tudo o mais precisa se ajustar.</p>
+  <p>O caminho é o seguinte. O Tesouro americano de 10 anos, que hoje rende <strong>5,01%</strong>, é a referência para o custo do dinheiro no mundo inteiro. Quando ele sobe, o dinheiro fica mais caro em todos os lugares: as empresas pagam mais para se financiar, os governos pagam mais para rolar as dívidas e os investidores passam a exigir mais retorno para manter o dinheiro em ativos de risco — ações, criptomoedas e moedas de países emergentes, como o real. Na segunda-feira, com o mercado já se preparando para a decisão, o Bitcoin caiu para cerca de <strong>US$ 47,3 mil</strong>, <strong>62,5% abaixo da máxima histórica</strong>, e o índice de medo extremo do mercado de criptomoedas marcou <strong>7 pontos</strong>, no 26º dia seguido abaixo de 25.</p>
+  <p>Para o Brasil, o efeito chega por dois canais. O primeiro é o dólar: quando os juros americanos sobem — ou quando o mercado passa a achar que eles vão ficar altos por mais tempo — o dólar tende a se fortalecer no mundo, e o real sente. O dólar fechou a segunda-feira a <strong>R$ 5,6914</strong>, e o Focus projeta <strong>R$ 5,60</strong> para o fim de 2026. O segundo canal é a Selic: o Copom decide os juros brasileiros olhando, entre outras coisas, para onde vão os juros americanos e para o dólar. Se o Fed sinalizar juros altos por mais tempo, o espaço para o Copom cortar a Selic — hoje em 13,75% — diminui, porque cortar os juros aqui, com os juros de lá subindo, pressiona o dólar e a inflação. É por isso que a Superquarta é um evento só: o dot plot de Washington e o comunicado de Brasília vão ser lidos como duas metades da mesma decisão.</p>
+
+  <div class="quadro">
+    <div class="quadro-badge">Para entender</div>
+    <h3>A mediana e o ponto médio da faixa — por que o número é sempre “4,1%” e não “4%”</h3>
+    <p>Quem lê o dot plot pela primeira vez estranha os números: 4,1%, 3,9%, 3,6% — por que não números redondos? Porque o Fed não decide os juros num número só: ele decide uma <strong>faixa</strong> de 0,25 ponto percentual — hoje, 3,75%–4,00%. Cada ponto do gráfico representa o <strong>ponto médio</strong> de uma faixa: a faixa de 4,00%–4,25% tem ponto médio 4,125%, que aparece como 4,1%; a faixa de 3,75%–4,00% tem ponto médio 3,875%, que aparece como 3,9%. Quando a mediana de setembro marca 4,1% para o fim de 2026, ela está dizendo, em linguagem de faixa, que o dirigente do meio projeta os juros na faixa de <strong>4,00%–4,25%</strong> no fim do ano. E é exatamente essa faixa — 4,00%–4,25% — que o mercado precifica para a decisão de quarta-feira, com cerca de 95,6% de chance de alta de 0,25 ponto. Ler a mediana é, na prática, ler a faixa: o número com uma casa decimal é só o jeito que o Fed encontrou de escrever, num gráfico, uma decisão que sempre vem em intervalos de um quarto de ponto.</p>
+  </div>
+
+  <h2>7. O dot plot não é uma promessa — o exemplo de 2021</h2>
+  <p>O erro mais comum ao ler o dot plot é tratá-lo como um plano. Não é. Cada ponto é uma opinião individual, feita com as informações daquele dia — e as informações mudam. O exemplo mais famoso é o de <strong>setembro de 2021</strong>: naquele mês, a mediana dos pontos indicava que os juros ficariam perto de zero até o fim de 2022 e que a primeira alta só viria em 2023. Seis meses depois, em março de 2022, o Fed começou a subir os juros — e terminou aquele ano com a taxa em <strong>4,25%–4,50%</strong>. Quem tinha lido o gráfico de 2021 como uma promessa perdeu o maior ciclo de altas em quarenta anos.</p>
+  <p>O erro aconteceu porque as projeções dependem de uma hipótese que ninguém controla: o futuro da inflação. Em 2021, os dirigentes achavam que a alta de preços era passageira; quando ela se mostrou persistente, as projeções mudaram — e os pontos mudaram junto. É por isso que o dot plot é atualizado quatro vezes por ano: cada versão nova é uma correção da anterior, à luz dos dados novos. A mediana de setembro de 2026, de 4,1%, é a melhor leitura que os dirigentes conseguiam fazer em setembro. Em dezembro, com três meses a mais de dados, eles podem manter, subir ou baixar os pontos — e o mercado vai reagir a cada movimento.</p>
+  <p>Há ainda um segundo motivo para não tratar os pontos como promessa: eles não são votados. Ninguém no comitê vota no dot plot, e nenhum dirigente é obrigado a defender, na reunião seguinte, o ponto que marcou três meses antes. O gráfico mostra o que cada um achava adequado naquele momento — não o que o comitê decidiu, nem o que ele vai decidir. A decisão de quarta-feira é uma só, e sai às 14h. O dot plot é o contexto dela — o mapa das opiniões que cercam a decisão — e vale exatamente por isso: ele mostra para onde o comitê como um todo está inclinado, mesmo quando a decisão do dia já estava precificada pelo mercado.</p>
+
+  <h2>8. O que olhar na quarta-feira — um roteiro de leitura</h2>
+  <p>Na quarta-feira, a leitura do dot plot pode ser feita em cinco passos, na ordem em que os números saem:</p>
+  <ol>
+    <li><strong>Às 14h de Washington, a decisão.</strong> O mercado espera uma alta de 0,25 ponto percentual, para 4,00%–4,25%, com cerca de 95,6% de chance — e uma chance pequena, de 4,4%, de uma alta maior, de 0,50 ponto. Se a decisão vier dentro do esperado, o mercado vai direto para o dot plot: a surpresa, se houver, estará nos pontos, não na taxa.</li>
+    <li><strong>A mediana do fim de 2026.</strong> Em setembro, ela era 4,1% — o ponto médio da faixa de 4,00%–4,25%. Se a mediana de dezembro continuar em 4,1%, o recado é que a alta de quarta-feira era a última do ano, como setembro já dizia. Se ela subir para 4,4%, o mercado vai entender que vem mais uma alta em 2027. Se cair para 3,9%, o recado é o oposto: o ciclo de altas terminou.</li>
+    <li><strong>A mediana de 2027 — e a dispersão.</strong> Em setembro, a mediana de 2027 também era 4,1%: nenhum corte no ano que vem. O que importa, além da mediana, é o espalhamento dos pontos: se os pontos de 2027 estiverem muito espalhados, o comitê está dividido — e a incerteza, por si só, já mexe com o mercado. Doze pontos em 4,1% e quatro em 4,4%, como em setembro para 2026, é um comitê inclinado para um lado. Pontos espalhados por três ou quatro faixas é um comitê sem consenso.</li>
+    <li><strong>O longo prazo.</strong> Em setembro, a mediana do longo prazo subiu de 3,1% para 3,2% — uma mudança pequena, mas com significado grande: os dirigentes passaram a achar que a taxa “normal” dos Estados Unidos é um pouco mais alta do que pensavam. Se dezembro subir de novo, para 3,4% ou 3,5%, o mercado vai rever para cima tudo o que precifica para os próximos anos — do Tesouro de 10 anos ao dólar.</li>
+    <li><strong>A coletiva de Warsh, às 14h30, e o Copom, às 18h30.</strong> Na coletiva, o presidente do Fed explica a decisão e é perguntado sobre os pontos — e uma frase dele pode valer mais que o gráfico inteiro. No Brasil, o Copom anuncia a Selic no fim do dia, e o comunicado vai ser lido junto com o dot plot: juros americanos altos por mais tempo e Selic parada em 13,75% contam, juntos, a história da Superquarta.</li>
+  </ol>
+  <p>Um último aviso para a leitura: não confunda o dot plot com o <strong>FedWatch</strong>, a ferramenta da bolsa de Chicago que o jornal cita nas edições — os 95,6% de chance de alta são a aposta do mercado, calculada a partir dos contratos futuros. O dot plot é a opinião dos dirigentes; o FedWatch é a aposta dos investidores. Quando os dois concordam, o mercado fica calmo. Quando discordam — os dirigentes marcando uma coisa e o mercado apostando outra — a quarta-feira fica volátil. Em setembro, os dois concordavam: a mediana dizia 4,1% e o mercado precificava a alta. Amanhã, a pergunta é se o acordo continua.</p>
+
+  <h2>9. Como acompanhar o dot plot no dia a dia</h2>
+  <p>Quem quiser acompanhar o dot plot sem depender do jornal pode seguir quatro passos, a cada trimestre:</p>
+  <ol>
+    <li><strong>Marque o calendário: março, junho, setembro e dezembro.</strong> O dot plot só é atualizado nas reuniões em que sai o Resumo das Projeções Econômicas — quatro vezes por ano. Nas outras quatro reuniões, o Fed decide os juros sem publicar pontos novos. A de amanhã, 9 de dezembro, é a última atualização do ano.</li>
+    <li><strong>Leia a mediana primeiro — e a dispersão depois.</strong> A mediana diz para onde vai o centro do comitê; a dispersão dos pontos diz o quanto o comitê concorda. Uma mediana que se move 0,25 ponto é um sinal; uma dispersão que se alarga é outro, diferente: ela diz que a incerteza aumentou.</li>
+    <li><strong>Compare a mediana com a reunião anterior.</strong> O valor de um dot plot está na mudança: de junho para setembro, a mediana de 2026 subiu de 3,8% para 4,1% — e foi essa subida, não o número em si, que o mercado leu como o sinal de mais uma alta. Guarde a tabela de setembro: ela é a régua com que a versão de dezembro vai ser medida.</li>
+    <li><strong>Compare o dot plot com o FedWatch.</strong> O FedWatch, da bolsa de Chicago, mostra o que o mercado aposta; o dot plot mostra o que os dirigentes projetam. Quando os dois divergem, um dos dois vai ter que se mover — e é nesse movimento que o mercado ganha ou perde dinheiro. O artigo de 18 de novembro explicou a ata do FOMC — o documento que registra o que foi discutido na reunião; o dot plot é o complemento dela: a ata diz o que foi dito, os pontos dizem o que cada um projeta.</li>
+  </ol>
+  <p>Um teste prático para quarta-feira: quando sair o dot plot novo, pergunte-se três coisas — a mediana de 2026 se moveu? A de 2027 se moveu? E os pontos estão mais juntos ou mais espalhados do que em setembro? Se as medianas ficarem paradas e os pontos se juntarem, o comitê está dizendo que o plano de setembro continua valendo — e o mercado tende a respirar aliviado. Se as medianas subirem, o recado é que os juros vão ficar altos por mais tempo — e o dólar, o Tesouro de 10 anos e a bolsa vão reagir na hora. O dot plot não diz para onde os juros vão com certeza — ele diz o que as dezenove pessoas que decidem os juros acham, hoje, que é o adequado. E, num mercado que vive de antecipar o futuro, saber o que elas acham já é metade da informação.</p>
+
+  <h2>10. O que observar daqui para frente</h2>
+  <ol>
+    <li><strong>Hoje, terça, 08/12: Pesquisa Mensal de Comércio de outubro (IBGE, 9h); IPC-S da primeira quadrissemana de dezembro; balança comercial de outubro dos Estados Unidos; começa a reunião do Fed; o Copom se reúne.</strong></li>
+    <li><strong>Quarta, 09/12: a Superquarta — o Fed decide os juros às 14h de Washington, com a atualização do dot plot e a coletiva de Warsh; o Copom decide a Selic, com o comunicado a partir das 18h30.</strong> O mercado espera alta de 0,25 ponto nos Estados Unidos, para 4,00%–4,25%, com cerca de 95,6% de chance, e a manutenção da Selic em 13,75% no Brasil. Balanços da Broadcom e da Adobe.</li>
+    <li><strong>Quinta, 10/12: CPI de novembro nos Estados Unidos; Pesquisa Mensal de Serviços de outubro; balanço da Costco.</strong></li>
+    <li><strong>Sexta, 11/12: IPCA de novembro (IBGE, 9h); INPC; Sinapi; IBC-Br de outubro.</strong></li>
+    <li><strong>Quarta, 23/12: sai o PCE de novembro nos Estados Unidos</strong> — a medida de inflação que o Fed acompanha de perto, depois da decisão desta semana.</li>
+  </ol>
+  <p>Na quarta-feira, a primeira leitura do dia chega às 14h de Washington, e a última, às 18h30 de Brasília. Entre uma e outra, o mercado vai ter o dot plot novo, a coletiva de Warsh e o comunicado do Copom — e, no fim do dia, a resposta para a pergunta que o jornal vem fazendo desde segunda-feira: os juros vão ficar altos por mais tempo, no Brasil e no mundo? O dot plot não responde sozinho — mas, amanhã, ele é a primeira peça da resposta. A segunda peça é o Copom. E a terceira, na sexta-feira, é o IPCA de novembro.</p>
+
+  <h2>O que vem nas próximas edições da série</h2>
+  <p>A Série Educação sai todos os dias no jornal. Na quarta-feira, 9 de dezembro, o tema é a Superquarta: o dia em que o Brasil e os Estados Unidos decidem os juros juntos — como as duas decisões se encontram, por que o Copom olha para o Fed antes de decidir a Selic, e o que o mercado faz quando as duas saem no mesmo dia.</p>
+
+  <div class="fontes">
+    <strong>Fontes:</strong> Jornal PVSR INVEST, Edição nº 30 (8 de dezembro de 2026) — Ibovespa 168.866,78 (−0,83% no dia; −4,36% em cinco pregões; dezembro −5,32% em cinco pregões; no ano +4,81%); dólar comercial R$ 5,6914 (−0,30% no dia; +3,19% em cinco pregões; no ano +3,70%); S&amp;P 500 7.222,54 (−1,02% no dia); Nasdaq 23.826,04 (−1,49%); Dow Jones 50.420,61 (−0,67%); VIX 23,26 (+7,34%); rendimento do Tesouro americano de 10 anos em 5,01%; reunião do Fed em 08–09/12, decisão na quarta, 09/12, às 14h de Washington, com cerca de 95,6% de chance de alta de 0,25 ponto percentual, para 4,00%–4,25%, e 4,4% de chance de alta de 0,50 ponto; coletiva de Warsh e dot plot atualizado; Trump pediu no domingo um corte “gigante” e disse que os Estados Unidos vivem deflação; Bitcoin a cerca de US$ 47,3 mil, 62,5% abaixo da máxima histórica; Fear &amp; Greed em 7, no 26º dia seguido abaixo de 25; Boletim Focus de 07/12 — IPCA de 2027 em 5,32% (oitava alta seguida), PIB de 2027 em 0,71% (oitava queda seguida), Selic em 13,75% no fim de 2026 e em 13,00% no fim de 2027, dólar a R$ 5,60 no fim de 2026; Selic em 13,75% ao ano; Copom decide a Selic na quarta, 09/12, na Superquarta. Federal Reserve, Summary of Economic Projections, 16 de setembro de 2026 — medianas do dot plot: fim de 2026 em 4,1%, fim de 2027 em 4,1%, fim de 2028 em 3,9%, fim de 2029 em 3,6%, longo prazo em 3,2%; distribuição para o fim de 2026: 12 participantes em 4,125%, 4 em 4,375% e 2 em 3,875%; 18 participantes, com o presidente Warsh sem enviar projeções; medianas de junho de 2026: 3,8% para 2026, 3,6% para 2027, 3,4% para 2028 e 3,1% para o longo prazo; medianas do SEP: PIB de 2,3% em 2026 e 2,4% em 2027, desemprego de 4,1%, PCE de 3,7% em 2026 e 2,3% em 2027, PCE núcleo de 3,4% em 2026; alta de 0,25 ponto em setembro, para 3,75%–4,00%, por unanimidade, a primeira desde 2023; manutenção da faixa na reunião de outubro. Federal Reserve, Summary of Economic Projections, setembro de 2021 — mediana sem alta de juros até 2023; primeira alta do ciclo em março de 2022, com a taxa em 4,25%–4,50% no fim de 2022. Artigos da Série Educação de 18 de novembro de 2026 — Ata do FOMC; de 23 de novembro de 2026 — Selic; de 26 de novembro de 2026 — VIX; de 29 de novembro de 2026 — Prêmio de risco; de 30 de novembro de 2026 — Boletim Focus; de 2 de dezembro de 2026 — PIB; e de 7 de dezembro de 2026 — Dívida pública. Banco Central do Brasil · CME Group (FedWatch) · Federal Reserve Board.
+  </div>
+</article>
+
+
+</main>
+
+<footer>
+  <div class="footer-mono"><span class="mono-pvsr">PVSR</span> <span class="mono-invest">INVEST</span> <span class="footer-by">by PSVR Holding Tech</span></div>
+  <div class="footer-credit">Pedro Reis · PVSR INVEST by PSVR HOLDING TECH</div>
+  <div class="footer-note">Jornal PVSR INVEST by PSVR HOLDING TECH — Série Educação · 8 de dezembro de 2026</div>
+</footer>
+
+<div class="aviso" style="max-width:1100px;margin:0 auto 40px;padding:16px 18px;">
+  <strong>Aviso importante:</strong> conteúdo informativo e educacional. Não é recomendação de investimento. Decisões de investimento devem considerar os seus próprios objetivos e a sua tolerância a risco — e, quando necessário, o acompanhamento de um profissional habilitado.
+</div>
+
+</body>
+</html>

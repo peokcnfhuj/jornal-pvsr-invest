@@ -275,7 +275,7 @@ footer{
 .nav-burger{display:none;cursor:pointer;padding:8px 2px}
 .nav-burger span{display:block;width:26px;height:2px;background:var(--gold-bright);margin:6px 0;border-radius:1px}
 .nav-links{display:flex;justify-content:center;gap:28px}
-@media (max-width:700px){
+@media (max-width:900px){
   .sitenav{flex-wrap:wrap;justify-content:flex-end}
   .nav-burger{display:block}
   .nav-toggle:not(:checked) ~ .nav-links{display:none}

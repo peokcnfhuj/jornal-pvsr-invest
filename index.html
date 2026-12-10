@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Jornal PVSR INVEST by PSVR HOLDING TECH — Investimentos &amp; Negócios</title>
-<meta name="description" content="Jornal diário de investimentos e negócios da PVSR INVEST by PSVR HOLDING TECH. Edições diárias e Série Educação. Conteúdo informativo e educacional.">
+<meta name="description" content="Jornal diário de investimentos e negócios da PVSR INVEST by PSVR HOLDING TECH. Edições diárias, Série Educação e Aulas de Investimento. Conteúdo informativo e educacional.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -23,8 +23,15 @@
 </header>
 
 <nav class="sitenav" aria-label="Navegação do jornal">
-  <a href="index.html" class="active">Edição do dia</a>
-  <a href="ao-vivo.html">Ao vivo</a>
+  <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Abrir ou fechar o menu">
+  <label for="nav-toggle" class="nav-burger" aria-label="Menu"><span></span><span></span><span></span></label>
+  <div class="nav-links">
+    <a href="index.html" class="active">Edição do dia</a>
+    <a href="ao-vivo.html">Ao vivo</a>
+    <a href="#aulas">Aulas de Investimento</a>
+    <a href="#educacao">Série Educação</a>
+    <a href="arquivo.html">Arquivo</a>
+  </div>
 </nav>
 
 <a class="live-banner" href="ao-vivo.html">
@@ -80,7 +87,7 @@
     </div>
   </section>
 
-  <section class="educacao">
+  <section class="educacao" id="educacao">
     <div class="educacao-badge">Série Educação · Hoje</div>
     <h2>CPI: o índice que mede a inflação nos Estados Unidos — e por que o Brasil inteiro olha para ele</h2>
     <p>O CPI de novembro sai hoje, às 10h30 de Brasília. O mercado espera −0,1% no mês e 3,7% em 12 meses, com o núcleo em 2,9% — um dia depois de o Fed subir os juros para 4,00%–4,25% e o Copom manter a Selic em 13,75%. O artigo de hoje explica o que é o CPI, como ele é medido e por que um número americano mexe com o dólar, os juros e a bolsa no Brasil.</p>
@@ -101,6 +108,16 @@
     </div>
   </section>
 
+  <section class="educacao" id="aulas">
+    <div class="educacao-badge">Aulas de Investimento · Novo</div>
+    <h2>Aulas de Investimento — aprender a investir, do zero, em linguagem simples</h2>
+    <p>Uma nova parte do jornal para ensinar investimento passo a passo: o que é investir, como funciona cada aplicação, o que olhar antes de colocar o dinheiro e os erros que mais custam caro para quem está começando. Sem pressa e sem jargão — cada aula é um post completo, em um de três tamanhos: <strong>curto, até 10 páginas</strong>, para um conceito de cada vez; <strong>médio, até 50 páginas</strong>, para um tema com exemplos e contas; e <strong>grande, até 150 páginas</strong>, para um guia completo do assunto.</p>
+    <div class="educacao-meta">Aula 1 no ar · 10 de dezembro de 2026 · ~8 min de leitura · Post curto</div>
+    <div class="hero-actions">
+      <a class="btn btn-gold" href="aulas-investimento-01.html">Ler a Aula 1</a>
+    </div>
+  </section>
+
   <section class="reader" id="reader" hidden>
     <div class="reader-bar">
       <span class="reader-title" id="reader-title">Leitura</span>
@@ -112,10 +129,18 @@
     <iframe id="reader-frame" title="Leitor de PDF" src="about:blank"></iframe>
   </section>
 
-  <section class="arquivo">
-    <h2>Arquivo — todas as edições</h2>
+  <section class="arquivo" id="arquivo">
+    <h2>Arquivo — as mais recentes</h2>
     <p class="arquivo-sub">Clique em “Ler online” para abrir a edição aqui mesmo, ou em “Baixar” para salvar o PDF.</p>
     <div class="lista">
+
+      <article class="row row-extra">
+        <div class="row-id"><div class="row-num">Aulas de Investimento — Aula 1</div><div class="row-date">10 de dezembro de 2026</div></div>
+        <div class="row-main"><h3>Antes do primeiro real: o que é investir e o que fazer antes de começar</h3><div class="row-meta">~8 min de leitura · Aulas de Investimento · Post curto</div></div>
+        <div class="row-actions">
+          <a class="btn btn-small btn-gold" href="aulas-investimento-01.html">Ler online</a>
+        </div>
+      </article>
 
       <article class="row row-extra">
         <div class="row-id"><div class="row-num">Série Educação — 10/12</div><div class="row-date">10 de dezembro de 2026</div></div>
@@ -133,156 +158,20 @@
         </div>
       </article>
 
-      <article class="row row-extra">
-        <div class="row-id"><div class="row-num">Série Educação — 08/12</div><div class="row-date">8 de dezembro de 2026</div></div>
-        <div class="row-main"><h3>Dot plot: o gráfico de pontinhos que mostra para onde vão os juros nos Estados Unidos — e por que o mercado vai ler cada ponto na quarta-feira</h3><div class="row-meta">~14 min de leitura · Série Educação, todos os dias</div></div>
-        <div class="row-actions">
-          <a class="btn btn-small btn-gold" href="serie-educacao-2026-12-08.html">Ler online</a>
-        </div>
-      </article>
-
-      <article class="row row-extra">
-        <div class="row-id"><div class="row-num">Série Educação — 07/12</div><div class="row-date">7 de dezembro de 2026</div></div>
-        <div class="row-main"><h3>Dívida pública: o que são os R$ 11,3 trilhões da dívida bruta — e por que o mercado olha para ela junto com o PIB</h3><div class="row-meta">~14 min de leitura · Série Educação, todos os dias</div></div>
-        <div class="row-actions">
-          <a class="btn btn-small btn-gold" href="serie-educacao-2026-12-07.html">Ler online</a>
-        </div>
-      </article>
-
-      <article class="row row-extra">
-        <div class="row-id"><div class="row-num">Série Educação — 06/12</div><div class="row-date">6 de dezembro de 2026</div></div>
-        <div class="row-main"><h3>Carteira teórica do Ibovespa: o que é, como ela é montada — e por que o índice muda de cara na segunda-feira</h3><div class="row-meta">~14 min de leitura · Série Educação, todos os dias</div></div>
-        <div class="row-actions">
-          <a class="btn btn-small btn-gold" href="serie-educacao-2026-12-06.html">Ler online</a>
-        </div>
-      </article>
-
-      <article class="row row-extra">
-        <div class="row-id"><div class="row-num">Série Educação — 05/12</div><div class="row-date">5 de dezembro de 2026</div></div>
-        <div class="row-main"><h3>Média móvel: a linha que separa tendência de ruído — e por que o Bitcoin está 34,7% abaixo da média de 200 semanas</h3><div class="row-meta">~14 min de leitura · Série Educação, todos os dias</div></div>
-        <div class="row-actions">
-          <a class="btn btn-small btn-gold" href="serie-educacao-2026-12-05.html">Ler online</a>
-        </div>
-      </article>
-
-      <article class="row row-extra">
-        <div class="row-id"><div class="row-num">Série Educação — 04/12</div><div class="row-date">4 de dezembro de 2026</div></div>
-        <div class="row-main"><h3>Payroll: o relatório de empregos que decide os juros nos Estados Unidos — e por que o Brasil inteiro olha para ele</h3><div class="row-meta">~13 min de leitura · Série Educação, todos os dias</div></div>
-        <div class="row-actions">
-          <a class="btn btn-small btn-gold" href="serie-educacao-2026-12-04.html">Ler online</a>
-        </div>
-      </article>
-
-      <article class="row row-extra">
-        <div class="row-id"><div class="row-num">Série Educação — 03/12</div><div class="row-date">3 de dezembro de 2026</div></div>
-        <div class="row-main"><h3>Liquidação: como a alavancagem transforma uma queda de 10% em uma avalanche de US$ 810 milhões</h3><div class="row-meta">~14 min de leitura · Série Educação, todos os dias</div></div>
-        <div class="row-actions">
-          <a class="btn btn-small btn-gold" href="serie-educacao-2026-12-03.html">Ler online</a>
-        </div>
-      </article>
-
-      <article class="row row-extra">
-        <div class="row-id"><div class="row-num">Série Educação — 02/12</div><div class="row-date">2 de dezembro de 2026</div></div>
-        <div class="row-main"><h3>PIB: o que é, como se mede — e o que a queda de 0,4% no 3º trimestre diz sobre a economia</h3><div class="row-meta">~15 min de leitura · Série Educação, todos os dias</div></div>
-        <div class="row-actions">
-          <a class="btn btn-small btn-gold" href="serie-educacao-2026-12-02.html">Ler online</a>
-        </div>
-      </article>
-
-      <article class="row row-extra">
-        <div class="row-id"><div class="row-num">Série Educação — 01/12</div><div class="row-date">1º de dezembro de 2026</div></div>
-        <div class="row-main"><h3>Caged: o retrato do emprego formal — o que as 3.271 vagas de outubro dizem sobre a economia</h3><div class="row-meta">~13 min de leitura · Série Educação, todos os dias</div></div>
-        <div class="row-actions">
-          <a class="btn btn-small btn-gold" href="serie-educacao-2026-12-01.html">Ler online</a>
-        </div>
-      </article>
-
-      <article class="row row-extra">
-        <div class="row-id"><div class="row-num">Série Educação — 30/11</div><div class="row-date">30 de novembro de 2026</div></div>
-        <div class="row-main"><h3>Boletim Focus: o termômetro das expectativas que o mercado lê toda segunda-feira — e por que ele mexe com o dólar, os juros e a bolsa</h3><div class="row-meta">~13 min de leitura · Série Educação, todos os dias</div></div>
-        <div class="row-actions">
-          <a class="btn btn-small btn-gold" href="serie-educacao-2026-11-30.html">Ler online</a>
-        </div>
-      </article>
-
-      <article class="row row-extra">
-        <div class="row-id"><div class="row-num">Série Educação — 29/11</div><div class="row-date">29 de novembro de 2026</div></div>
-        <div class="row-main"><h3>Prêmio de risco: o preço do medo que fez o dólar cair 7% em uma semana — e por que um nome mudou tudo sem nenhuma medida nova</h3><div class="row-meta">~13 min de leitura · Série Educação, todos os dias</div></div>
-        <div class="row-actions">
-          <a class="btn btn-small btn-gold" href="serie-educacao-2026-11-29.html">Ler online</a>
-        </div>
-      </article>
-
-      <article class="row row-extra">
-        <div class="row-id"><div class="row-num">Série Educação — 28/11</div><div class="row-date">28 de novembro de 2026</div></div>
-        <div class="row-main"><h3>Superávit primário: o que é, por que o mercado comemorou os R$ 52 bilhões de outubro — e o que ele não resolve sozinho</h3><div class="row-meta">~13 min de leitura · Série Educação, todos os dias</div></div>
-        <div class="row-actions">
-          <a class="btn btn-small btn-gold" href="serie-educacao-2026-11-28.html">Ler online</a>
-        </div>
-      </article>
-
-      <article class="row row-extra">
-        <div class="row-id"><div class="row-num">Série Educação — 27/11</div><div class="row-date">27 de novembro de 2026</div></div>
-        <div class="row-main"><h3>Aperto de vendidos (short squeeze): quando quem aposta na queda é obrigado a comprar</h3><div class="row-meta">~13 min de leitura · Série Educação, todos os dias</div></div>
-        <div class="row-actions">
-          <a class="btn btn-small btn-gold" href="serie-educacao-2026-11-27.html">Ler online</a>
-        </div>
-      </article>
-
-      <article class="row row-extra">
-        <div class="row-id"><div class="row-num">Série Educação — 26/11</div><div class="row-date">26 de novembro de 2026</div></div>
-        <div class="row-main"><h3>VIX: o medidor de medo da bolsa — e por que ele dispara quando as ações caem</h3><div class="row-meta">~13 min de leitura · Série Educação, todos os dias</div></div>
-        <div class="row-actions">
-          <a class="btn btn-small btn-gold" href="serie-educacao-2026-11-26.html">Ler online</a>
-        </div>
-      </article>
-
-      <article class="row row-extra">
-        <div class="row-id"><div class="row-num">Série Educação — 25/11</div><div class="row-date">25 de novembro de 2026</div></div>
-        <div class="row-main"><h3>IPCA e PCE: os dois termômetros da inflação que decidem os juros</h3><div class="row-meta">~13 min de leitura · Série Educação, todos os dias</div></div>
-        <div class="row-actions">
-          <a class="btn btn-small btn-gold" href="serie-educacao-2026-11-25.html">Ler online</a>
-        </div>
-      </article>
-
-      <article class="row row-extra">
-        <div class="row-id"><div class="row-num">Série Educação — 24/11</div><div class="row-date">24 de novembro de 2026</div></div>
-        <div class="row-main"><h3>ETF: o fundo que se compra como se fosse uma ação</h3><div class="row-meta">~13 min de leitura · Série Educação, todos os dias</div></div>
-        <div class="row-actions">
-          <a class="btn btn-small btn-gold" href="serie-educacao-2026-11-24.html">Ler online</a>
-        </div>
-      </article>
-
-      <article class="row row-extra">
-        <div class="row-id"><div class="row-num">Série Educação — 23/11</div><div class="row-date">23 de novembro de 2026</div></div>
-        <div class="row-main"><h3>Selic: a taxa que move tudo no Brasil</h3><div class="row-meta">~13 min de leitura · Série Educação, todos os dias</div></div>
-        <div class="row-actions">
-          <a class="btn btn-small btn-gold" href="serie-educacao-2026-11-23.html">Ler online</a>
-        </div>
-      </article>
-
-      <article class="row row-extra">
-        <div class="row-id"><div class="row-num">Série Educação — 22/11</div><div class="row-date">22 de novembro de 2026</div></div>
-        <div class="row-main"><h3>Tesouro Direto na prática: do cadastro ao resgate</h3><div class="row-meta">~13 min de leitura · Série Educação, todos os dias</div></div>
-        <div class="row-actions">
-          <a class="btn btn-small btn-gold" href="serie-educacao-2026-11-22.html">Ler online</a>
-        </div>
-      </article>
-
-      <article class="row row-extra">
-        <div class="row-id"><div class="row-num">Série Educação — 21/11</div><div class="row-date">21 de novembro de 2026</div></div>
-        <div class="row-main"><h3>Reserva de emergência: o primeiro passo antes de investir</h3><div class="row-meta">~12 min de leitura · Série Educação, todos os dias</div></div>
-        <div class="row-actions">
-          <a class="btn btn-small btn-gold" href="serie-educacao-2026-11-21.html">Ler online</a>
-        </div>
-      </article>
-
       <article class="row">
         <div class="row-id"><div class="row-num">Edição nº 31</div><div class="row-date">9 de dezembro de 2026</div></div>
         <div class="row-main"><h3>Ibovespa cai pela 6ª vez seguida e a Superquarta decide os juros</h3><div class="row-meta">6 páginas · Ibovespa 167.726,17 · Dólar R$ 5,724</div></div>
         <div class="row-actions">
           <button class="btn btn-small btn-gold" data-pdf="pdfs/relatorio-pvsr-invest-2026-12-09.pdf" data-title="Edição nº 31 — 9 de dezembro de 2026">Ler online</button>
           <a class="btn btn-small btn-outline" href="pdfs/relatorio-pvsr-invest-2026-12-09.pdf" download="PVSR INVEST — Investimentos &amp; Negócios — Edição 31 — 2026-12-09.pdf">Baixar</a>
+        </div>
+      </article>
+
+      <article class="row row-extra">
+        <div class="row-id"><div class="row-num">Série Educação — 08/12</div><div class="row-date">8 de dezembro de 2026</div></div>
+        <div class="row-main"><h3>Dot plot: o gráfico de pontinhos que mostra para onde vão os juros nos Estados Unidos — e por que o mercado vai ler cada ponto na quarta-feira</h3><div class="row-meta">~14 min de leitura · Série Educação, todos os dias</div></div>
+        <div class="row-actions">
+          <a class="btn btn-small btn-gold" href="serie-educacao-2026-12-08.html">Ler online</a>
         </div>
       </article>
 
@@ -295,12 +184,28 @@
         </div>
       </article>
 
+      <article class="row row-extra">
+        <div class="row-id"><div class="row-num">Série Educação — 07/12</div><div class="row-date">7 de dezembro de 2026</div></div>
+        <div class="row-main"><h3>Dívida pública: o que são os R$ 11,3 trilhões da dívida bruta — e por que o mercado olha para ela junto com o PIB</h3><div class="row-meta">~14 min de leitura · Série Educação, todos os dias</div></div>
+        <div class="row-actions">
+          <a class="btn btn-small btn-gold" href="serie-educacao-2026-12-07.html">Ler online</a>
+        </div>
+      </article>
+
       <article class="row">
         <div class="row-id"><div class="row-num">Edição nº 29</div><div class="row-date">7 de dezembro de 2026</div></div>
         <div class="row-main"><h3>Bitcoin dispara e volta a US$ 48 mil depois da pior semana desde 2022</h3><div class="row-meta">6 páginas · Ibovespa 170.284,48 · Dólar R$ 5,708</div></div>
         <div class="row-actions">
           <button class="btn btn-small btn-gold" data-pdf="pdfs/relatorio-pvsr-invest-2026-12-07.pdf" data-title="Edição nº 29 — 7 de dezembro de 2026">Ler online</button>
           <a class="btn btn-small btn-outline" href="pdfs/relatorio-pvsr-invest-2026-12-07.pdf" download="PVSR INVEST — Investimentos &amp; Negócios — Edição 29 — 2026-12-07.pdf">Baixar</a>
+        </div>
+      </article>
+
+      <article class="row row-extra">
+        <div class="row-id"><div class="row-num">Série Educação — 06/12</div><div class="row-date">6 de dezembro de 2026</div></div>
+        <div class="row-main"><h3>Carteira teórica do Ibovespa: o que é, como ela é montada — e por que o índice muda de cara na segunda-feira</h3><div class="row-meta">~14 min de leitura · Série Educação, todos os dias</div></div>
+        <div class="row-actions">
+          <a class="btn btn-small btn-gold" href="serie-educacao-2026-12-06.html">Ler online</a>
         </div>
       </article>
 
@@ -312,238 +217,15 @@
           <a class="btn btn-small btn-outline" href="pdfs/relatorio-pvsr-invest-2026-12-06.pdf" download="PVSR INVEST — Investimentos &amp; Negócios — Edição 28 — 2026-12-06.pdf">Baixar</a>
         </div>
       </article>
-
-      <article class="row">
-        <div class="row-id"><div class="row-num">Edição nº 27</div><div class="row-date">5 de dezembro de 2026</div></div>
-        <div class="row-main"><h3>Bitcoin rompe US$ 45 mil e Wall Street despenca após payroll fraco</h3><div class="row-meta">6 páginas · Ibovespa 170.284,48 · Dólar R$ 5,708</div></div>
-        <div class="row-actions">
-          <button class="btn btn-small btn-gold" data-pdf="pdfs/relatorio-pvsr-invest-2026-12-05.pdf" data-title="Edição nº 27 — 5 de dezembro de 2026">Ler online</button>
-          <a class="btn btn-small btn-outline" href="pdfs/relatorio-pvsr-invest-2026-12-05.pdf" download="PVSR INVEST — Investimentos &amp; Negócios — Edição 27 — 2026-12-05.pdf">Baixar</a>
-        </div>
-      </article>
-
-      <article class="row">
-        <div class="row-id"><div class="row-num">Edição nº 26</div><div class="row-date">4 de dezembro de 2026</div></div>
-        <div class="row-main"><h3>Bitcoin despenca para US$ 51 mil e payroll de hoje decide o rumo dos juros</h3><div class="row-meta">6 páginas · Ibovespa 170.703,08 · Dólar R$ 5,686</div></div>
-        <div class="row-actions">
-          <button class="btn btn-small btn-gold" data-pdf="pdfs/relatorio-pvsr-invest-2026-12-04.pdf" data-title="Edição nº 26 — 4 de dezembro de 2026">Ler online</button>
-          <a class="btn btn-small btn-outline" href="pdfs/relatorio-pvsr-invest-2026-12-04.pdf" download="PVSR INVEST — Investimentos &amp; Negócios — Edição 26 — 2026-12-04.pdf">Baixar</a>
-        </div>
-      </article>
-
-      <article class="row">
-        <div class="row-id"><div class="row-num">Edição nº 25</div><div class="row-date">3 de dezembro de 2026</div></div>
-        <div class="row-main"><h3>Bitcoin despenca 10,7% após alerta de segurança e Ibovespa cai 1,15% com PIB fraco</h3><div class="row-meta">6 páginas · Ibovespa 172.625,31 · Dólar R$ 5,587</div></div>
-        <div class="row-actions">
-          <button class="btn btn-small btn-gold" data-pdf="pdfs/relatorio-pvsr-invest-2026-12-03.pdf" data-title="Edição nº 25 — 3 de dezembro de 2026">Ler online</button>
-          <a class="btn btn-small btn-outline" href="pdfs/relatorio-pvsr-invest-2026-12-03.pdf" download="PVSR INVEST — Investimentos &amp; Negócios — Edição 25 — 2026-12-03.pdf">Baixar</a>
-        </div>
-      </article>
-
-      <article class="row">
-        <div class="row-id"><div class="row-num">Edição nº 24</div><div class="row-date">2 de dezembro de 2026</div></div>
-        <div class="row-main"><h3>Ibovespa cai 2,08% na abertura de dezembro e petróleo salta com tensão no Ormuz</h3><div class="row-meta">6 páginas · Ibovespa 174.631,18 · Dólar R$ 5,587</div></div>
-        <div class="row-actions">
-          <button class="btn btn-small btn-gold" data-pdf="pdfs/relatorio-pvsr-invest-2026-12-02.pdf" data-title="Edição nº 24 — 2 de dezembro de 2026">Ler online</button>
-          <a class="btn btn-small btn-outline" href="pdfs/relatorio-pvsr-invest-2026-12-02.pdf" download="PVSR INVEST — Investimentos &amp; Negócios — Edição 24 — 2026-12-02.pdf">Baixar</a>
-        </div>
-      </article>
-
-      <article class="row">
-        <div class="row-id"><div class="row-num">Edição nº 23</div><div class="row-date">1º de dezembro de 2026</div></div>
-        <div class="row-main"><h3>Ibovespa fecha novembro em alta de 6,21% e Bitcoin volta aos US$ 61 mil</h3><div class="row-meta">6 páginas · Ibovespa 178.348,24 · Dólar R$ 5,570</div></div>
-        <div class="row-actions">
-          <button class="btn btn-small btn-gold" data-pdf="pdfs/relatorio-pvsr-invest-2026-12-01.pdf" data-title="Edição nº 23 — 1º de dezembro de 2026">Ler online</button>
-          <a class="btn btn-small btn-outline" href="pdfs/relatorio-pvsr-invest-2026-12-01.pdf" download="PVSR INVEST — Investimentos &amp; Negócios — Edição 23 — 2026-12-01.pdf">Baixar</a>
-        </div>
-      </article>
-
-      <article class="row">
-        <div class="row-id"><div class="row-num">Edição nº 22</div><div class="row-date">30 de novembro de 2026</div></div>
-        <div class="row-main"><h3>Bitcoin volta a US$ 59,6 mil na segunda; Opep+ adia as cotas de 2027 para junho</h3><div class="row-meta">6 páginas · Ibovespa 176.573,35 · Dólar R$ 5,516</div></div>
-        <div class="row-actions">
-          <button class="btn btn-small btn-gold" data-pdf="pdfs/relatorio-pvsr-invest-2026-11-30.pdf" data-title="Edição nº 22 — 30 de novembro de 2026">Ler online</button>
-          <a class="btn btn-small btn-outline" href="pdfs/relatorio-pvsr-invest-2026-11-30.pdf" download="PVSR INVEST — Investimentos &amp; Negócios — Edição 22 — 2026-11-30.pdf">Baixar</a>
-        </div>
-      </article>
-
-      <article class="row">
-        <div class="row-id"><div class="row-num">Edição nº 21</div><div class="row-date">29 de novembro de 2026</div></div>
-        <div class="row-main"><h3>Bitcoin cai a US$ 58,4 mil no domingo; Opep+ decide hoje sob tensão no Golfo</h3><div class="row-meta">6 páginas · Ibovespa 176.573,35 · Dólar R$ 5,516</div></div>
-        <div class="row-actions">
-          <button class="btn btn-small btn-gold" data-pdf="pdfs/relatorio-pvsr-invest-2026-11-29.pdf" data-title="Edição nº 21 — 29 de novembro de 2026">Ler online</button>
-          <a class="btn btn-small btn-outline" href="pdfs/relatorio-pvsr-invest-2026-11-29.pdf" download="PVSR INVEST — Investimentos &amp; Negócios — Edição 21 — 2026-11-29.pdf">Baixar</a>
-        </div>
-      </article>
-
-      <article class="row">
-        <div class="row-id"><div class="row-num">Edição nº 20</div><div class="row-date">28 de novembro de 2026</div></div>
-        <div class="row-main"><h3>Dólar despenca 3,97% a R$ 5,52 e Ibovespa devolve a alta; Wall Street dispara e Bitcoin perde os US$ 60 mil</h3><div class="row-meta">6 páginas · Ibovespa 176.573,35 · Dólar R$ 5,516</div></div>
-        <div class="row-actions">
-          <button class="btn btn-small btn-gold" data-pdf="pdfs/relatorio-pvsr-invest-2026-11-28.pdf" data-title="Edição nº 20 — 28 de novembro de 2026">Ler online</button>
-          <a class="btn btn-small btn-outline" href="pdfs/relatorio-pvsr-invest-2026-11-28.pdf" download="PVSR INVEST — Investimentos &amp; Negócios — Edição 20 — 2026-11-28.pdf">Baixar</a>
-        </div>
-      </article>
-
-      <article class="row">
-        <div class="row-id"><div class="row-num">Edição nº 19</div><div class="row-date">27 de novembro de 2026</div></div>
-        <div class="row-main"><h3>Ibovespa dispara 6,07% com Trabuco na Fazenda; dólar cai a R$ 5,74 e Bitcoin volta aos US$ 61 mil</h3><div class="row-meta">6 páginas · Ibovespa 176.799,84 · Dólar R$ 5,744</div></div>
-        <div class="row-actions">
-          <button class="btn btn-small btn-gold" data-pdf="pdfs/relatorio-pvsr-invest-2026-11-27.pdf" data-title="Edição nº 19 — 27 de novembro de 2026">Ler online</button>
-          <a class="btn btn-small btn-outline" href="pdfs/relatorio-pvsr-invest-2026-11-27.pdf" download="PVSR INVEST — Investimentos &amp; Negócios — Edição 19 — 2026-11-27.pdf">Baixar</a>
-        </div>
-      </article>
-
-      <article class="row">
-        <div class="row-id"><div class="row-num">Edição nº 18</div><div class="row-date">26 de novembro de 2026</div></div>
-        <div class="row-main"><h3>Ibovespa sobe 1,58% com o nome da Fazenda no radar; Dow apaga queda de 1.100 pontos e Bitcoin volta aos US$ 60 mil</h3><div class="row-meta">6 páginas · Ibovespa 166.684,61 · Dólar R$ 5,818</div></div>
-        <div class="row-actions">
-          <button class="btn btn-small btn-gold" data-pdf="pdfs/relatorio-pvsr-invest-2026-11-26.pdf" data-title="Edição nº 18 — 26 de novembro de 2026">Ler online</button>
-          <a class="btn btn-small btn-outline" href="pdfs/relatorio-pvsr-invest-2026-11-26.pdf" download="PVSR INVEST — Investimentos &amp; Negócios — Edição 18 — 2026-11-26.pdf">Baixar</a>
-        </div>
-      </article>
-
-      <article class="row">
-        <div class="row-id"><div class="row-num">Edição nº 17</div><div class="row-date">25 de novembro de 2026</div></div>
-        <div class="row-main"><h3>Dow cruza os 50 mil pontos e o rali esfria; Bitcoin fica abaixo dos US$ 60 mil</h3><div class="row-meta">6 páginas · Ibovespa 164.089,81 · Dólar R$ 5,911</div></div>
-        <div class="row-actions">
-          <button class="btn btn-small btn-gold" data-pdf="pdfs/relatorio-pvsr-invest-2026-11-25.pdf" data-title="Edição nº 17 — 25 de novembro de 2026">Ler online</button>
-          <a class="btn btn-small btn-outline" href="pdfs/relatorio-pvsr-invest-2026-11-25.pdf" download="PVSR INVEST — Investimentos &amp; Negócios — Edição 17 — 2026-11-25.pdf">Baixar</a>
-        </div>
-      </article>
-
-      <article class="row">
-        <div class="row-id"><div class="row-num">Edição nº 16</div><div class="row-date">24 de novembro de 2026</div></div>
-        <div class="row-main"><h3>Huang volta e Wall Street tem o melhor dia desde abril; Bitcoin perde os US$ 60 mil</h3><div class="row-meta">6 páginas · Ibovespa 164.796,05 · Dólar R$ 5,929</div></div>
-        <div class="row-actions">
-          <button class="btn btn-small btn-gold" data-pdf="pdfs/relatorio-pvsr-invest-2026-11-24.pdf" data-title="Edição nº 16 — 24 de novembro de 2026">Ler online</button>
-          <a class="btn btn-small btn-outline" href="pdfs/relatorio-pvsr-invest-2026-11-24.pdf" download="PVSR INVEST — Investimentos &amp; Negócios — Edição 16 — 2026-11-24.pdf">Baixar</a>
-        </div>
-      </article>
-
-      <article class="row">
-        <div class="row-id"><div class="row-num">Edição nº 15</div><div class="row-date">23 de novembro de 2026</div></div>
-        <div class="row-main"><h3>Futuros sobem após a pior semana desde 2020; Bitcoin segura US$ 61 mil</h3><div class="row-meta">6 páginas · Ibovespa 166.376,43 · Dólar R$ 5,934</div></div>
-        <div class="row-actions">
-          <button class="btn btn-small btn-gold" data-pdf="pdfs/relatorio-pvsr-invest-2026-11-23.pdf" data-title="Edição nº 15 — 23 de novembro de 2026">Ler online</button>
-          <a class="btn btn-small btn-outline" href="pdfs/relatorio-pvsr-invest-2026-11-23.pdf" download="PVSR INVEST — Investimentos &amp; Negócios — Edição 15 — 2026-11-23.pdf">Baixar</a>
-        </div>
-      </article>
-
-      <article class="row">
-        <div class="row-id"><div class="row-num">Edição nº 14</div><div class="row-date">22 de novembro de 2026</div></div>
-        <div class="row-main"><h3>Bitcoin volta aos US$ 60 mil após tocar a mínima em dois anos</h3><div class="row-meta">6 páginas · Ibovespa 166.376,43 · Dólar R$ 5,934</div></div>
-        <div class="row-actions">
-          <button class="btn btn-small btn-gold" data-pdf="pdfs/relatorio-pvsr-invest-2026-11-22.pdf" data-title="Edição nº 14 — 22 de novembro de 2026">Ler online</button>
-          <a class="btn btn-small btn-outline" href="pdfs/relatorio-pvsr-invest-2026-11-22.pdf" download="PVSR INVEST — Investimentos &amp; Negócios — Edição 14 — 2026-11-22.pdf">Baixar</a>
-        </div>
-      </article>
-
-      <article class="row">
-        <div class="row-id"><div class="row-num">Edição nº 13</div><div class="row-date">21 de novembro de 2026</div></div>
-        <div class="row-main"><h3>Wall Street entra em correção e o Bitcoin cai abaixo dos US$ 60 mil</h3><div class="row-meta">6 páginas · Ibovespa 166.376,43 · Dólar R$ 5,934</div></div>
-        <div class="row-actions">
-          <button class="btn btn-small btn-gold" data-pdf="pdfs/relatorio-pvsr-invest-2026-11-21.pdf" data-title="Edição nº 13 — 21 de novembro de 2026">Ler online</button>
-          <a class="btn btn-small btn-outline" href="pdfs/relatorio-pvsr-invest-2026-11-21.pdf" download="PVSR INVEST — Investimentos &amp; Negócios — Edição 13 — 2026-11-21.pdf">Baixar</a>
-        </div>
-      </article>
-
-      <article class="row">
-        <div class="row-id"><div class="row-num">Edição nº 12</div><div class="row-date">20 de novembro de 2026</div></div>
-        <div class="row-main"><h3>Dólar a R$ 5,93, Wall Street em queda e a estreia da Anthropic</h3><div class="row-meta">6 páginas · Ibovespa 166.376,43 · Dólar R$ 5,934</div></div>
-        <div class="row-actions">
-          <button class="btn btn-small btn-gold" data-pdf="pdfs/relatorio-pvsr-invest-2026-11-20.pdf" data-title="Edição nº 12 — 20 de novembro de 2026">Ler online</button>
-          <a class="btn btn-small btn-outline" href="pdfs/relatorio-pvsr-invest-2026-11-20.pdf" download="PVSR INVEST — Investimentos &amp; Negócios — Edição 12 — 2026-11-20.pdf">Baixar</a>
-        </div>
-      </article>
-
-      <article class="row">
-        <div class="row-id"><div class="row-num">Edição nº 11</div><div class="row-date">19 de novembro de 2026</div></div>
-        <div class="row-main"><h3>Dólar a R$ 5,87, Fed duro e a maior estreia da história</h3><div class="row-meta">6 páginas · Ibovespa 167.537,95 · Dólar R$ 5,867</div></div>
-        <div class="row-actions">
-          <button class="btn btn-small btn-gold" data-pdf="pdfs/relatorio-pvsr-invest-2026-11-19.pdf" data-title="Edição nº 11 — 19 de novembro de 2026">Ler online</button>
-          <a class="btn btn-small btn-outline" href="pdfs/relatorio-pvsr-invest-2026-11-19.pdf" download="PVSR INVEST — Investimentos &amp; Negócios — Edição 11 — 2026-11-19.pdf">Baixar</a>
-        </div>
-      </article>
-
-      <article class="row">
-        <div class="row-id"><div class="row-num">Edição nº 10</div><div class="row-date">18 de novembro de 2026</div></div>
-        <div class="row-main"><h3>Nvidia supera as expectativas, dólar renova a máxima em 19 meses e Wall Street cai</h3><div class="row-meta">6 páginas · Ibovespa 169.816,64 · Dólar R$ 5,782</div></div>
-        <div class="row-actions">
-          <button class="btn btn-small btn-gold" data-pdf="pdfs/relatorio-pvsr-invest-2026-11-18.pdf" data-title="Edição nº 10 — 18 de novembro de 2026">Ler online</button>
-          <a class="btn btn-small btn-outline" href="pdfs/relatorio-pvsr-invest-2026-11-18.pdf" download="PVSR INVEST — Investimentos &amp; Negócios — Edição 10 — 2026-11-18.pdf">Baixar</a>
-        </div>
-      </article>
-
-      <article class="row">
-        <div class="row-id"><div class="row-num">Edição nº 09</div><div class="row-date">17 de novembro de 2026</div></div>
-        <div class="row-main"><h3>Dólar dispara a R$ 5,78, bolsa cai 1,83% e Nasdaq entra em correção</h3><div class="row-meta">6 páginas · Ibovespa 169.295,41 · Dólar R$ 5,7777</div></div>
-        <div class="row-actions">
-          <button class="btn btn-small btn-gold" data-pdf="pdfs/relatorio-pvsr-invest-2026-11-17.pdf" data-title="Edição nº 09 — 17 de novembro de 2026">Ler online</button>
-          <a class="btn btn-small btn-outline" href="pdfs/relatorio-pvsr-invest-2026-11-17.pdf" download="PVSR INVEST — Investimentos &amp; Negócios — Edição 09 — 2026-11-17.pdf">Baixar</a>
-        </div>
-      </article>
-
-      <article class="row">
-        <div class="row-id"><div class="row-num">Edição nº 08</div><div class="row-date">16 de novembro de 2026</div></div>
-        <div class="row-main"><h3>Bitcoin toca os US$ 62 mil e respira, mas fecha a 6ª semana seguida de queda</h3><div class="row-meta">6 páginas · Ibovespa 172.458 · Dólar R$ 5,657</div></div>
-        <div class="row-actions">
-          <button class="btn btn-small btn-gold" data-pdf="pdfs/relatorio-pvsr-invest-2026-11-16.pdf" data-title="Edição nº 08 — 16 de novembro de 2026">Ler online</button>
-          <a class="btn btn-small btn-outline" href="pdfs/relatorio-pvsr-invest-2026-11-16.pdf" download="PVSR INVEST — Investimentos &amp; Negócios — Edição 08 — 2026-11-16.pdf">Baixar</a>
-        </div>
-      </article>
-
-      <article class="row">
-        <div class="row-id"><div class="row-num">Edição nº 07</div><div class="row-date">15 de novembro de 2026</div></div>
-        <div class="row-main"><h3>Bitcoin despenca no fim de semana e cai ao menor nível desde julho</h3><div class="row-meta">6 páginas · Ibovespa 172.458 · Dólar R$ 5,657</div></div>
-        <div class="row-actions">
-          <button class="btn btn-small btn-gold" data-pdf="pdfs/relatorio-pvsr-invest-2026-11-15.pdf" data-title="Edição nº 07 — 15 de novembro de 2026">Ler online</button>
-          <a class="btn btn-small btn-outline" href="pdfs/relatorio-pvsr-invest-2026-11-15.pdf" download="PVSR INVEST — Investimentos &amp; Negócios — Edição 07 — 2026-11-15.pdf">Baixar</a>
-        </div>
-      </article>
-
-      <article class="row">
-        <div class="row-id"><div class="row-num">Edição nº 06</div><div class="row-date">14 de novembro de 2026</div></div>
-        <div class="row-main"><h3>Bolsa sobe na sexta-feira 13; Bitcoin rompe os US$ 68 mil</h3><div class="row-meta">6 páginas · Ibovespa 172.458 · Dólar R$ 5,657</div></div>
-        <div class="row-actions">
-          <button class="btn btn-small btn-gold" data-pdf="pdfs/relatorio-pvsr-invest-2026-11-14.pdf" data-title="Edição nº 06 — 14 de novembro de 2026">Ler online</button>
-          <a class="btn btn-small btn-outline" href="pdfs/relatorio-pvsr-invest-2026-11-14.pdf" download="PVSR INVEST — Investimentos &amp; Negócios — Edição 06 — 2026-11-14.pdf">Baixar</a>
-        </div>
-      </article>
-
-      <article class="row">
-        <div class="row-id"><div class="row-num">Edição nº 05</div><div class="row-date">13 de novembro de 2026</div></div>
-        <div class="row-main"><h3>O dia em que o dólar disparou e o Bitcoin perdeu os US$ 70 mil</h3><div class="row-meta">6 páginas · Ibovespa 171.324 · Dólar R$ 5,6507</div></div>
-        <div class="row-actions">
-          <button class="btn btn-small btn-gold" data-pdf="pdfs/relatorio-pvsr-invest-2026-11-13.pdf" data-title="Edição nº 05 — 13 de novembro de 2026">Ler online</button>
-          <a class="btn btn-small btn-outline" href="pdfs/relatorio-pvsr-invest-2026-11-13.pdf" download="PVSR INVEST — Investimentos &amp; Negócios — Edição 05 — 2026-11-13.pdf">Baixar</a>
-        </div>
-      </article>
-
-      <article class="row">
-        <div class="row-id"><div class="row-num">Edição nº 04</div><div class="row-date">12 de novembro de 2026</div></div>
-        <div class="row-main"><h3>O dia em que a tecnologia puxou o mundo para cima</h3><div class="row-meta">6 páginas · Ibovespa 172.060 · Dólar R$ 5,5628</div></div>
-        <div class="row-actions">
-          <button class="btn btn-small btn-gold" data-pdf="pdfs/relatorio-pvsr-invest-2026-11-12.pdf" data-title="Edição nº 04 — 12 de novembro de 2026">Ler online</button>
-          <a class="btn btn-small btn-outline" href="pdfs/relatorio-pvsr-invest-2026-11-12.pdf" download="PVSR INVEST — Investimentos &amp; Negócios — Edição 04 — 2026-11-12.pdf">Baixar</a>
-        </div>
-      </article>
-
-      <article class="row row-extra">
-        <div class="row-id"><div class="row-num">Série Educação — Extra</div><div class="row-date">17 de novembro de 2026</div></div>
-        <div class="row-main"><h3>O que é cada coisa no mundo dos investimentos — 81 termos explicados</h3><div class="row-meta">18 páginas · Glossário completo · Para guardar e consultar</div></div>
-        <div class="row-actions">
-          <button class="btn btn-small btn-gold" data-pdf="pdfs/relatorio-pvsr-invest-serie-educacao-2026-11-17.pdf" data-title="Série Educação — Edição Extra — 17 de novembro de 2026">Ler online</button>
-          <a class="btn btn-small btn-outline" href="pdfs/relatorio-pvsr-invest-serie-educacao-2026-11-17.pdf" download="PVSR INVEST — Investimentos &amp; Negócios — Série Educação — Edição Extra — 2026-11-17.pdf">Baixar</a>
-        </div>
-      </article>
-
+    </div>
+    <div class="hero-actions ver-tudo">
+      <a class="btn btn-gold" href="arquivo.html">Ver arquivo completo →</a>
     </div>
   </section>
 
   <section class="sobre">
     <h2>Sobre o jornal</h2>
-    <p>O <strong>Jornal PVSR INVEST by PSVR HOLDING TECH</strong> é o jornal diário de investimentos e negócios da PVSR INVEST. Cada edição traz os números do dia — Ibovespa, dólar, bolsas americanas e criptomoedas — com gráficos, contexto e quadros “Para entender”. A <strong>Série Educação</strong> ensina os termos do mercado em linguagem simples, para acompanhar o jornal sem depender de ninguém.</p>
+    <p>O <strong>Jornal PVSR INVEST by PSVR HOLDING TECH</strong> é o jornal diário de investimentos e negócios da PVSR INVEST. Cada edição traz os números do dia — Ibovespa, dólar, bolsas americanas e criptomoedas — com gráficos, contexto e quadros “Para entender”. A <strong>Série Educação</strong> ensina os termos do mercado em linguagem simples, para acompanhar o jornal sem depender de ninguém. As <strong>Aulas de Investimento</strong> ensinam a investir do zero, em posts curtos, médios e grandes, sempre em linguagem simples.</p>
     <p class="aviso">Conteúdo informativo e educacional. Não é recomendação de investimento. Decisões de investimento devem considerar os seus próprios objetivos e a sua tolerância a risco — e, quando necessário, o acompanhamento de um profissional habilitado.</p>
   </section>
 </main>

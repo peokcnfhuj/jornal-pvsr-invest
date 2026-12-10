@@ -268,3 +268,20 @@ footer{
 @media (min-width:1600px){
   .masthead-top,.ticker,.live,.sitenav,.live-banner,main{max-width:1440px}
 }
+
+/* ===== Menu hambúrguer (3 linhas) — só vale quando o checkbox existe ===== */
+/* O ao-vivo.html usa o mesmo .sitenav sem o checkbox: nenhuma regra abaixo o toca. */
+.nav-toggle{position:absolute;opacity:0;pointer-events:none}
+.nav-burger{display:none;cursor:pointer;padding:8px 2px}
+.nav-burger span{display:block;width:26px;height:2px;background:var(--gold-bright);margin:6px 0;border-radius:1px}
+.nav-links{display:flex;justify-content:center;gap:28px}
+@media (max-width:700px){
+  .sitenav{flex-wrap:wrap;justify-content:flex-end}
+  .nav-burger{display:block}
+  .nav-toggle:not(:checked) ~ .nav-links{display:none}
+  .nav-toggle:checked ~ .nav-links{display:flex;flex-direction:column;align-items:flex-start;gap:16px;width:100%;padding:10px 2px 4px}
+}
+
+/* ===== Arquivo completo ===== */
+.arquivo h2:not(:first-child){margin-top:36px}
+.arquivo .ver-tudo{margin-top:22px}

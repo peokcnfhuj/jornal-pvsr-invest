@@ -6,6 +6,16 @@
 <title>Jornal PVSR INVEST by PSVR HOLDING TECH — Investimentos &amp; Negócios</title>
 <meta name="description" content="Jornal diário de investimentos e negócios da PVSR INVEST by PSVR HOLDING TECH. Edições diárias, Série Educação e Aulas de Investimento. Conteúdo informativo e educacional.">
 <link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#060608">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="PVSR INVEST">
+<style>
+.install-fab{position:fixed;right:16px;bottom:16px;z-index:999;background:linear-gradient(180deg,#e8c85a,#c9a227);color:#141005;font-weight:700;border:0;border-radius:999px;padding:13px 20px;font-size:.95rem;cursor:pointer;box-shadow:0 6px 24px rgba(0,0,0,.55)}
+</style>
 </head>
 <body>
 
@@ -31,6 +41,8 @@
     <a href="#aulas">Aulas de Investimento</a>
     <a href="#educacao">Série Educação</a>
     <a href="arquivo.html">Arquivo</a>
+    <a href="#" data-install-app>⬇ Instalar app</a>
+    <a href="instalar.html">Como instalar o app</a>
   </div>
 </nav>
 
@@ -272,6 +284,8 @@
   <div class="footer-note">Jornal PVSR INVEST by PSVR HOLDING TECH — Investimentos &amp; Negócios · 4 de dezembro de 2026</div>
 </footer>
 
+<button class="install-fab" data-install-app>⬇ Instalar app</button>
 <script src="app.js"></script>
+<script src="pwa.js"></script>
 </body>
 </html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Como instalar o app · Jornal PVSR INVEST by PSVR HOLDING TECH</title>
+<meta name="description" content="Instale o Jornal PVSR INVEST como aplicativo no Android e no iPhone, direto do site, sem loja de aplicativos.">
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#060608">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="PVSR INVEST">
+<style>
+.install-wrap{max-width:760px;margin:0 auto;padding:24px 18px 48px}
+.install-wrap h1{font-size:1.7rem;margin:.4em 0}
+.install-wrap h2{color:var(--gold-bright);margin:1.4em 0 .4em}
+.install-wrap ol{line-height:1.9;padding-left:1.4em}
+.install-btn{display:inline-block;background:linear-gradient(180deg,#e8c85a,#c9a227);color:#141005;font-weight:700;border:0;border-radius:999px;padding:14px 26px;font-size:1rem;cursor:pointer;text-decoration:none}
+.install-note{color:var(--text-dim);line-height:1.7}
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="masthead-top">
+    <span>PVSR INVEST by PSVR HOLDING TECH</span>
+    <span class="masthead-ed">Aplicativo</span>
+    <span>Investimentos &amp; Negócios</span>
+  </div>
+  <div class="masthead-title">
+    <div class="monogram"><span class="mono-pvsr">PVSR</span> <span class="mono-invest">INVEST</span></div>
+    <div class="masthead-sub">Jornal <span class="gold">PVSR INVEST</span> by PSVR HOLDING TECH</div>
+  </div>
+</header>
+
+<nav class="sitenav" aria-label="Navegação do jornal">
+  <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Abrir ou fechar o menu">
+  <label for="nav-toggle" class="nav-burger" aria-label="Menu"><span></span><span></span><span></span></label>
+  <div class="nav-links">
+    <a href="index.html">Edição do dia</a>
+    <a href="ao-vivo.html">Ao vivo</a>
+    <a href="index.html#aulas">Aulas de Investimento</a>
+    <a href="index.html#educacao">Série Educação</a>
+    <a href="arquivo.html">Arquivo</a>
+    <a href="#" data-install-app>⬇ Instalar app</a>
+    <a href="instalar.html" class="active">Como instalar o app</a>
+  </div>
+</nav>
+
+<main class="install-wrap">
+  <h1>Como instalar o app PVSR INVEST</h1>
+  <p class="install-note">O jornal vira aplicativo direto do site — sem loja, sem ocupar quase nada de espaço. Depois de instalado, ele abre em tela cheia pelo ícone <strong>PVSR INVEST</strong>, igual a qualquer outro app, e a edição do dia continua chegando normalmente.</p>
+  <p><button class="install-btn" data-install-app>⬇ Instalar app</button></p>
+  <p class="install-note">Se o botão acima não abrir a instalação no seu aparelho, siga o passo a passo manual do seu celular:</p>
+
+  <h2>Android (Chrome)</h2>
+  <ol>
+    <li>Abra <strong>jornal-pvsr-invest.vercel.app</strong> no Chrome.</li>
+    <li>Toque no botão <strong>⬇ Instalar app</strong> na capa do jornal — ou toque nos <strong>três pontinhos ⋮</strong> no canto superior direito do Chrome.</li>
+    <li>Toque em <strong>“Instalar aplicativo”</strong> (em alguns aparelhos aparece “Adicionar à tela inicial”).</li>
+    <li>Confirme em <strong>Instalar</strong>. O ícone PVSR INVEST aparece na tela inicial.</li>
+  </ol>
+
+  <h2>iPhone (Safari)</h2>
+  <ol>
+    <li>Abra <strong>jornal-pvsr-invest.vercel.app</strong> no Safari (precisa ser o Safari, não outro navegador).</li>
+    <li>Toque no botão <strong>Compartilhar</strong> (o quadradinho com a seta para cima), na barra de baixo.</li>
+    <li>Role a lista e toque em <strong>“Adicionar à Tela de Início”</strong>.</li>
+    <li>Confira o nome <strong>PVSR INVEST</strong> e toque em <strong>Adicionar</strong>. O ícone aparece na tela inicial.</li>
+  </ol>
+
+  <p class="install-note">Já instalou? O botão some sozinho quando o jornal está aberto pelo aplicativo. Conteúdo informativo e educacional — não é recomendação de investimento.</p>
+  <p><a href="index.html">← Voltar para a edição do dia</a></p>
+</main>
+
+<footer>
+  <div class="footer-mono"><span class="mono-pvsr">PVSR</span> <span class="mono-invest">INVEST</span> <span class="footer-by">by PSVR Holding Tech</span></div>
+  <div class="footer-credit">Pedro Reis · PVSR INVEST by PSVR HOLDING TECH</div>
+</footer>
+
+<script src="pwa.js"></script>
+</body>
+</html>
